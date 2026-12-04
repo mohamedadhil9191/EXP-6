@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |Mohamed adhil A | **Reg. No.:** |26015627 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |4-12-26 | **Batch / Section:** |260DJ084 |
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="602" height="457" alt="image" src="https://github.com/user-attachments/assets/fd018728-ddbc-4eed-9e46-9e4a52a921ab" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,19 +58,21 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1236" height="719" alt="Screenshot 2026-12-03 152355" src="https://github.com/user-attachments/assets/cb6689b4-f622-47d3-95c5-0ea3d744929c" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1228" height="722" alt="Screenshot 2026-12-03 152340" src="https://github.com/user-attachments/assets/7ca818da-a41f-47c8-9ec0-e5ab02516d9e" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = ___10___ V      Frequency f = __3000____ Hz      Null voltage = ______ V**
 
 ### A. Positive displacement of core
 
@@ -111,7 +114,8 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="395" height="710" alt="image" src="https://github.com/user-attachments/assets/44465140-3e1c-4eeb-a06b-7e8301330fe5" />
+
 
 **Figure 4:** LVDT characteristics
 
